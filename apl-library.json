@@ -1,0 +1,20 @@
+{
+  "name": "datashader",
+  "package": "datashader",
+  "version": "1.0.0",
+  "title": "مكتبة datashader — رسم ملايين النقاط بسرعة للغة APL",
+  "description": "رسم ملايين النقاط بسرعة. كلمات عربية للغة APL تلف حزمة datashader.",
+  "entry": "datashader_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "datashader"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "datashader"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-datashader"
+}
