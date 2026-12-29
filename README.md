@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة datashader للغة APL
 
 رسم ملايين النقاط بسرعة. كلمات عربية للغة APL تلف حزمة Python الحقيقية `datashader`.
